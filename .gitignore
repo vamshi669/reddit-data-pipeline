@@ -1,11 +1,64 @@
-.venv/
+# ---- Python ----
 __pycache__/
-.env
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
-.DS_Store
-.airflow/
-logs/
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+.envrc
+*.log
 
+# ---- Airflow ----
+logs/
+airflow_logs/
+airflow.db
+unittests.cfg
+
+# ---- Docker ----
+*.pid
+*.tar
+*.bak
+*.swp
+*.tmp
+*.temp
+docker-compose.override.yml
+.env.docker
+
+# ---- Config & Credentials ----
 config/config.conf
+config/*.conf
+*.ini
+*.cfg
+*.json
+*.yaml
+*.yml
+*.pem
+*.key
+*.crt
+*.env
+
+# ---- Local Data ----
+data/
+output/
+*.csv
+*.parquet
+*.zip
+*.gz
+
+# ---- VS Code / Editor ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- OS Specific ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Build & Distribution ----
+build/
+dist/
+*.egg-info/
